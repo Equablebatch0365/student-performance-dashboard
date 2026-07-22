@@ -1,0 +1,12 @@
+{
+  "filters": {
+    "Grade": "9",
+    "Class": "All",
+    "Subject": "All",
+    "Gender": "All",
+    "Term": "All"
+  },
+  "min_attendance": 0,
+  "at_risk_only": true,
+  "page_size": 20
+}
